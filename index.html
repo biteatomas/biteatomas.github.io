@@ -1,0 +1,1357 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>蓝猫影院_免费播放电视剧全部_高清正版视频平台</title>
+<meta name="description" content="蓝猫影院官方网站，专注免费播放电视剧全部与高清影视内容，聚合原创剧集、创作者社区与精品专题，为观众提供专业、值得信赖的在线观影体验。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a2a4a'/%3E%3Cpath d='M14 24l10 8-10 8z' fill='%2340c9ff'/%3E%3Ccircle cx='42' cy='26' r='6' fill='%23ffd166'/%3E%3Ccircle cx='48' cy='40' r='5' fill='%23ff6b6b'/%3E%3C/svg%3E">
+<style>
+:root{
+  --navy:#101b33;
+  --navy-2:#16233f;
+  --line:#233154;
+  --ink:#e9eefb;
+  --ink-dim:#9fb0d0;
+  --cyan:#40c9ff;
+  --cyan-soft:rgba(64,201,255,.14);
+  --amber:#ffd166;
+  --coral:#ff6b6b;
+  --card:#152038;
+  --radius:16px;
+  --sticky-h:104px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--sticky-h)}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(64,201,255,.10), transparent 60%),
+    radial-gradient(900px 500px at -10% 30%, rgba(255,209,102,.06), transparent 60%),
+    var(--navy);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+img{height:auto}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ===== 吸顶公告 + 页头 ===== */
+.sticky-shell{position:sticky;top:0;z-index:60;backdrop-filter:blur(14px);background:rgba(16,27,51,.92);border-bottom:1px solid var(--line)}
+.notice-bar{background:linear-gradient(90deg,#1d2c4e,#132038 60%,#1d2c4e);border-bottom:1px dashed var(--line);font-size:13px;color:var(--ink-dim)}
+.notice-bar .wrap{display:flex;align-items:center;gap:12px;min-height:40px;padding-block:6px;flex-wrap:wrap}
+.notice-tag{background:var(--cyan-soft);color:var(--cyan);border:1px solid rgba(64,201,255,.35);padding:1px 9px;border-radius:999px;font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.notice-bar strong{color:var(--amber);font-weight:600}
+.notice-more{margin-left:auto;color:var(--cyan);white-space:nowrap;font-size:13px}
+.notice-more:hover{text-decoration:underline}
+
+.site-header .wrap{display:flex;align-items:center;gap:22px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.brand-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,#1e3358,#0f1a30);border:1px solid var(--line);display:grid;place-items:center}
+.brand-name{font-size:19px;font-weight:800;letter-spacing:.03em}
+.brand-name em{font-style:normal;color:var(--cyan)}
+.brand-sub{font-size:11px;color:var(--ink-dim);letter-spacing:.22em}
+.main-nav{display:flex;gap:4px;flex:1;flex-wrap:wrap}
+.main-nav a{font-size:14px;color:var(--ink-dim);padding:7px 12px;border-radius:9px;transition:.2s;white-space:nowrap}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--ink);background:rgba(64,201,255,.10)}
+.header-tools{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.search-box{position:relative;display:flex;align-items:center;background:#0d1729;border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 14px;transition:.2s}
+.search-box:focus-within{border-color:rgba(64,201,255,.6);box-shadow:0 0 0 3px rgba(64,201,255,.12)}
+.search-box input{background:none;border:none;outline:none;color:var(--ink);width:150px;font-size:13px}
+.search-box input::placeholder{color:#6d7d9e}
+.search-box button{background:var(--cyan);color:#08111f;border-radius:999px;padding:5px 13px;font-size:13px;font-weight:700}
+.search-hint{position:absolute;top:calc(100% + 8px);left:0;right:0;background:#0f1c33;border:1px solid var(--line);border-radius:12px;padding:8px;font-size:13px;color:var(--ink-dim);display:none;box-shadow:0 18px 40px rgba(0,0,0,.45);z-index:70}
+.search-hint.open{display:block}
+.search-hint b{color:var(--cyan)}
+.btn-ghost{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--ink-dim);transition:.2s}
+.btn-ghost:hover{border-color:rgba(64,201,255,.5);color:var(--cyan)}
+.nav-toggle{display:none;border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:13px}
+
+/* ===== 首屏 4:6 左文右图 ===== */
+.hero{padding:56px 0 40px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:44px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.16em;color:var(--cyan);border:1px solid rgba(64,201,255,.35);background:var(--cyan-soft);padding:5px 13px;border-radius:999px;margin-bottom:20px}
+.hero h1{font-size:clamp(30px,4.4vw,50px);line-height:1.18;font-weight:900;letter-spacing:-.01em}
+.hero h1 span{background:linear-gradient(100deg,var(--cyan),var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-lead{margin-top:18px;color:var(--ink-dim);font-size:15.5px;max-width:34em}
+.hero-intro{margin-top:16px;font-size:14px;color:#c2cfe6;border-left:2px solid var(--cyan);padding-left:14px;background:linear-gradient(90deg,rgba(64,201,255,.07),transparent);border-radius:0 8px 8px 0;padding-block:8px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:12px 14px}
+.stat b{display:block;font-size:22px;color:var(--cyan);font-weight:800;letter-spacing:.01em}
+.stat small{color:var(--ink-dim);font-size:12.5px}
+.hero-actions{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+.btn-primary{background:linear-gradient(120deg,var(--cyan),#7ee0ff);color:#071120;font-weight:800;padding:11px 24px;border-radius:999px;font-size:14.5px;box-shadow:0 10px 30px rgba(64,201,255,.25);transition:.2s}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(64,201,255,.35)}
+.btn-outline{border:1px solid var(--line);color:var(--ink);padding:11px 22px;border-radius:999px;font-size:14.5px;font-weight:600;transition:.2s}
+.btn-outline:hover{border-color:var(--amber);color:var(--amber)}
+.hero-visual{position:relative}
+.hero-visual .frame{border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.hero-visual .frame svg{width:100%;height:auto}
+.hero-badge{position:absolute;left:18px;bottom:18px;background:rgba(10,18,34,.82);border:1px solid var(--line);backdrop-filter:blur(6px);border-radius:12px;padding:10px 14px;font-size:13px;color:var(--ink)}
+.hero-badge b{color:var(--amber)}
+.player-chip{position:absolute;top:18px;right:18px;background:rgba(10,18,34,.82);border:1px solid rgba(64,201,255,.4);color:var(--cyan);border-radius:999px;padding:6px 14px;font-size:12.5px;letter-spacing:.08em}
+
+/* ===== 通用 section ===== */
+section{padding:52px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:26px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(22px,2.6vw,30px);font-weight:850;letter-spacing:.01em;line-height:1.3}
+.sec-head h2 i{font-style:normal;color:var(--cyan);margin-right:10px}
+.sec-desc{color:var(--ink-dim);font-size:14px;max-width:52em;margin-top:6px}
+.tag-row{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font-size:12.5px;color:var(--ink-dim);border:1px solid var(--line);padding:3px 11px;border-radius:999px;transition:.2s;cursor:pointer}
+.tag:hover,.tag.active{color:var(--cyan);border-color:rgba(64,201,255,.55);background:var(--cyan-soft)}
+
+/* 焦点内容 */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;align-items:start}
+.focus-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s}
+.focus-card:hover{transform:translateY(-4px);border-color:rgba(64,201,255,.45);box-shadow:0 22px 46px rgba(0,0,0,.4)}
+.focus-card figure{position:relative;aspect-ratio:16/9;overflow:hidden}
+.focus-card figure svg{width:100%;height:100%}
+.play-badge{position:absolute;inset:0;display:grid;place-items:center}
+.play-badge span{width:56px;height:56px;border-radius:50%;background:rgba(10,18,34,.7);border:1px solid rgba(255,255,255,.4);display:grid;place-items:center;color:#fff;font-size:19px;padding-left:4px}
+.focus-body{padding:18px 20px 20px}
+.focus-body h3{font-size:17.5px;font-weight:750;line-height:1.5}
+.focus-body p{font-size:13.5px;color:var(--ink-dim);margin-top:8px}
+.meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:12.5px;color:#8597b8}
+.meta .dot{width:3px;height:3px;border-radius:50%;background:#4a5b7c}
+.focus-list{display:grid;gap:12px}
+.mini-item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 17px;transition:.22s;display:block}
+.mini-item:hover{border-color:rgba(64,201,255,.45);transform:translateX(4px)}
+.mini-item h3{font-size:15px;font-weight:700;line-height:1.5}
+.mini-item h3:hover{color:var(--cyan)}
+.mini-item p{font-size:13px;color:var(--ink-dim);margin-top:5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mini-foot{display:flex;align-items:center;gap:12px;margin-top:9px;font-size:12px;color:#8597b8;flex-wrap:wrap}
+.chip{font-size:11.5px;color:var(--cyan);background:var(--cyan-soft);border-radius:6px;padding:1px 8px}
+
+/* 视频列表 */
+.video-list{display:grid;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+.video-row{display:grid;grid-template-columns:74px minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line);transition:.2s}
+.video-row:last-child{border-bottom:none}
+.video-row:hover{background:rgba(64,201,255,.055)}
+.video-thumb{width:74px;height:52px;border-radius:10px;overflow:hidden;border:1px solid var(--line);flex-shrink:0}
+.video-thumb svg{width:100%;height:100%}
+.video-info h3{font-size:15px;font-weight:700;line-height:1.45}
+.video-info p{font-size:12.8px;color:var(--ink-dim);margin-top:4px}
+.video-actions{display:flex;align-items:center;gap:8px}
+.act{font-size:12.5px;color:#8597b8;border:1px solid var(--line);border-radius:999px;padding:4px 11px;transition:.2s;white-space:nowrap}
+.act:hover{color:var(--cyan);border-color:rgba(64,201,255,.5)}
+.act.liked{color:var(--coral);border-color:rgba(255,107,107,.55);background:rgba(255,107,107,.1)}
+.act.saved{color:var(--amber);border-color:rgba(255,209,102,.55);background:rgba(255,209,102,.1)}
+
+/* 关键词解析 */
+.analysis{background:linear-gradient(180deg,rgba(22,35,63,.9),rgba(16,27,51,.6));border:1px solid var(--line);border-radius:var(--radius);padding:34px clamp(20px,3vw,42px)}
+.analysis h2{font-size:clamp(21px,2.4vw,27px);font-weight:850;margin-bottom:8px}
+.analysis .lead{color:var(--ink-dim);font-size:14px;margin-bottom:26px}
+.analysis h3{font-size:16.5px;color:var(--amber);font-weight:750;margin:24px 0 8px;padding-left:12px;border-left:3px solid var(--cyan)}
+.analysis p{font-size:14.3px;color:#c3d0e7;margin-bottom:10px;text-align:justify}
+.analysis p b{color:var(--ink)}
+
+/* 专题 */
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.topic{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 22px 18px;display:flex;flex-direction:column;transition:.25s}
+.topic:hover{transform:translateY(-4px);border-color:rgba(255,209,102,.45)}
+.topic .status{font-size:12px;color:var(--amber);border:1px solid rgba(255,209,102,.4);background:rgba(255,209,102,.1);border-radius:999px;padding:2px 10px;align-self:flex-start;margin-bottom:12px}
+.topic h3{font-size:16.5px;font-weight:800;line-height:1.45}
+.topic>p{font-size:13.2px;color:var(--ink-dim);margin-top:7px}
+.topic ul{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px;display:grid;gap:9px}
+.topic li{font-size:13px;color:#b7c5de;display:flex;gap:8px;align-items:baseline}
+.topic li::before{content:"▸";color:var(--cyan);flex-shrink:0}
+
+/* 作者 */
+.author-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.author{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;transition:.25s;position:relative}
+.author:hover{border-color:rgba(64,201,255,.5);transform:translateY(-3px)}
+.author-top{display:flex;align-items:center;gap:13px}
+.avatar{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:19px;font-weight:800;flex-shrink:0;border:1px solid rgba(255,255,255,.12)}
+.av1{background:linear-gradient(135deg,#2a5c8a,#40c9ff);color:#04141f}
+.av2{background:linear-gradient(135deg,#8a6a2a,#ffd166);color:#241a05}
+.av3{background:linear-gradient(135deg,#8a2f3a,#ff6b6b);color:#2a0707}
+.av4{background:linear-gradient(135deg,#3a2a8a,#9b8cff);color:#0a0630}
+.av5{background:linear-gradient(135deg,#2a8a6a,#6cf0b0);color:#04261a}
+.av6{background:linear-gradient(135deg,#8a4a2a,#ffa96b);color:#2a1206}
+.author-name{font-size:15.5px;font-weight:750}
+.author-field{font-size:12.3px;color:var(--cyan);margin-top:2px}
+.author p{font-size:13px;color:var(--ink-dim);margin-top:14px}
+.author-stats{display:flex;gap:16px;margin-top:13px;font-size:12.3px;color:#8597b8;flex-wrap:wrap}
+.author-stats b{color:var(--ink);font-weight:700}
+.author-link{margin-top:14px;font-size:12.8px;color:var(--cyan);display:inline-flex;align-items:center;gap:5px}
+.author-link:hover{text-decoration:underline}
+
+/* 榜单 + 评价双列 */
+.dual-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:start}
+.rank-list{display:grid;gap:10px}
+.rank{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:13px;padding:13px 16px;transition:.2s}
+.rank:hover{border-color:rgba(255,209,102,.45);transform:translateX(3px)}
+.rank-no{font-size:15px;font-weight:850;color:#5e7196;text-align:center}
+.rank:nth-child(1) .rank-no{color:var(--amber)}
+.rank:nth-child(2) .rank-no{color:#cfd9ee}
+.rank:nth-child(3) .rank-no{color:#d3a06a}
+.rank h3{font-size:13.8px;font-weight:700;line-height:1.45}
+.rank small{font-size:12px;color:#8597b8}
+.rank .heat{font-size:12.3px;color:var(--coral);white-space:nowrap}
+
+.comment-col{display:grid;gap:12px}
+.review{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;transition:.2s}
+.review:hover{border-color:rgba(64,201,255,.4)}
+.review-top{display:flex;align-items:center;gap:10px;font-size:12.8px;color:#8597b8}
+.review-top b{color:var(--ink);font-size:13.3px}
+.review-top .stars{margin-left:auto;color:var(--amber);letter-spacing:1px}
+.review p{font-size:13.3px;color:#c3d0e7;margin-top:8px}
+.review.short p{font-size:13px}
+
+/* 企业动态 / FAQ / 合作 */
+.three-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:26px;align-items:start}
+.news-list{display:grid;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+.news{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;padding:15px 18px;border-bottom:1px solid var(--line)}
+.news:last-child{border-bottom:none}
+.news time{font-size:12px;color:var(--cyan);white-space:nowrap;padding-top:2px}
+.news h3{font-size:14px;font-weight:700;line-height:1.5}
+.news h3:hover{color:var(--cyan)}
+.news p{font-size:12.6px;color:var(--ink-dim);margin-top:3px}
+
+details.faq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0;margin-bottom:10px;overflow:hidden;transition:.2s}
+details.faq[open]{border-color:rgba(64,201,255,.45)}
+details.faq summary{list-style:none;cursor:pointer;padding:13px 18px;font-size:14px;font-weight:650;display:flex;justify-content:space-between;gap:12px;align-items:center}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";color:var(--cyan);font-size:18px;font-weight:800;transition:.2s;flex-shrink:0}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq p{padding:0 18px 15px;font-size:13.2px;color:var(--ink-dim)}
+
+.partner-wall{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px;margin-top:6px}
+.partner{border:1px dashed var(--line);border-radius:11px;padding:14px 10px;text-align:center;font-size:13px;color:#a7b7d4;transition:.2s}
+.partner:hover{border-color:rgba(64,201,255,.5);color:var(--cyan);background:rgba(64,201,255,.06)}
+
+/* CTA */
+.cta{margin:14px 0 0;background:linear-gradient(115deg,#16243f,#101b33 55%,#1a2a48);border:1px solid var(--line);border-radius:22px;padding:38px clamp(22px,4vw,52px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:26px;align-items:center}
+.cta h2{font-size:clamp(20px,2.4vw,27px);font-weight:850}
+.cta p{color:var(--ink-dim);font-size:14px;margin-top:8px;max-width:44em}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap}
+
+/* 页脚 */
+footer{border-top:1px solid var(--line);margin-top:50px;padding:44px 0 30px;background:rgba(10,18,34,.6)}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,.8fr));gap:30px}
+.foot-brand p{font-size:13.2px;color:var(--ink-dim);margin-top:12px;max-width:30em}
+.foot-col h4{font-size:13.8px;font-weight:750;margin-bottom:12px;color:var(--ink)}
+.foot-col a,.foot-col span{display:block;font-size:12.8px;color:#8fa1c0;margin-bottom:8px;transition:.2s}
+.foot-col a:hover{color:var(--cyan)}
+.foot-bottom{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.3px;color:#7c8dab}
+
+/* 回到顶部 */
+.to-top{position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--cyan),#57d7ff);color:#071120;font-size:17px;font-weight:800;display:grid;place-items:center;box-shadow:0 12px 30px rgba(64,201,255,.35);opacity:0;visibility:hidden;transform:translateY(14px);transition:.3s;z-index:80}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+
+/* Toast / Modal */
+.toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#0f1c33;border:1px solid rgba(64,201,255,.5);color:var(--ink);padding:11px 22px;border-radius:999px;font-size:13.5px;opacity:0;visibility:hidden;transition:.3s;z-index:120;box-shadow:0 16px 40px rgba(0,0,0,.5)}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(5,10,20,.72);backdrop-filter:blur(4px);display:none;z-index:110;padding:24px}
+.modal-mask.open{display:grid;place-items:center}
+.modal{width:min(520px,94vw);background:#121e37;border:1px solid var(--line);border-radius:18px;padding:26px;max-height:88vh;overflow:auto}
+.modal h3{font-size:18px;font-weight:800;margin-bottom:6px}
+.modal .sub{font-size:13px;color:var(--ink-dim);margin-bottom:18px}
+.modal label{display:block;font-size:12.8px;color:#9db0cf;margin:12px 0 6px}
+.modal input,.modal textarea,.modal select{width:100%;background:#0d1729;border:1px solid var(--line);border-radius:10px;padding:10px 13px;color:var(--ink);font-size:13.5px;outline:none;font-family:inherit}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:rgba(64,201,255,.6)}
+.modal textarea{min-height:96px;resize:vertical}
+.modal-foot{display:flex;gap:10px;justify-content:flex-end;margin-top:20px;flex-wrap:wrap}
+.modal-foot button{padding:9px 20px;border-radius:999px;font-size:13.5px;font-weight:700}
+.m-cancel{border:1px solid var(--line);color:var(--ink-dim)}
+.m-ok{background:var(--cyan);color:#071120}
+
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .focus-grid,.dual-grid,.three-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media(max-width:820px){
+  :root{--sticky-h:150px}
+  .main-nav{display:none;order:5;flex-basis:100%;padding:10px 0 4px;border-top:1px solid var(--line);margin-top:4px}
+  .main-nav.open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .site-header .wrap{flex-wrap:wrap;padding-block:10px}
+  .nav-toggle{display:block}
+  .search-box input{width:110px}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .video-row{grid-template-columns:62px minmax(0,1fr);gap:12px}
+  .video-actions{grid-column:2;justify-content:flex-start}
+  .video-thumb{width:62px;height:44px}
+  .foot-grid{grid-template-columns:1fr}
+  .hero{padding-top:34px}
+  .notice-more{margin-left:0}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="notice-bar">
+    <div class="wrap">
+      <span class="notice-tag">官方公告</span>
+      <span><strong>12 月片单更新</strong>：都市情感剧《长街灯火》全 36 集已上线，支持高清免费播放；「冬日剧集共创企划」报名通道同步开启。</span>
+      <a class="notice-more" href="#news">查看企业动态 →</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="蓝猫影院首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6 6l7 6-7 6V6z" fill="#40c9ff"/><circle cx="17" cy="8" r="2.4" fill="#ffd166"/><circle cx="18.5" cy="15.5" r="2" fill="#ff6b6b"/></svg>
+        </span>
+        <span>
+          <span class="brand-name">蓝猫<em>影院</em></span>
+          <span class="brand-sub">LANMAO CINEMA</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#focus">焦点推荐</a>
+        <a href="#videos">剧集片单</a>
+        <a href="#analysis">观影指南</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#rank">榜单口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="search-box">
+          <label class="sr-only" for="siteSearch">搜索剧集或创作者</label>
+          <input id="siteSearch" type="search" placeholder="搜索剧集 / 创作者" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+          <div class="search-hint" id="searchHint" role="status" aria-live="polite"></div>
+        </div>
+        <button class="btn-ghost" type="button" id="submitBtn">投稿</button>
+        <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">蓝猫影院 · 官方网站</span>
+        <h1 id="heroTitle">蓝猫影院<span>免费播放电视剧全部</span></h1>
+        <p class="hero-lead">作为深耕在线视频领域的品牌平台，我们以高清、正版、专业的剧集内容与创作者社区，为观众提供稳定的追剧体验，为企业搭建值得信赖的内容生态。</p>
+        <p class="hero-intro">蓝猫影院官网专注「免费播放电视剧全部」这一核心需求：从都市情感、悬疑推理到家庭生活题材，剧集按完整季数整理上线，支持倍速、选集与收藏，并持续更新官方片单与专题企划。这里有企业级的清晰片库，也有社区的温度与真实口碑。</p>
+
+        <div class="hero-stats">
+          <div class="stat"><b>12,800+</b><small>全集剧集收录</small></div>
+          <div class="stat"><b>3,600万</b><small>月度观影用户</small></div>
+          <div class="stat"><b>98.6%</b><small>播放稳定口碑</small></div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn-primary" href="#videos">立即播放剧集</a>
+          <a class="btn-outline" href="#topics">查看专题企划</a>
+          <button class="btn-outline" type="button" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="frame">
+          <svg viewBox="0 0 720 520" role="img" aria-label="蓝猫影院首页主视觉：夜色城市剧场中悬浮的播放界面与剧集海报">
+            <defs>
+              <linearGradient id="hgSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#0b1526"/>
+                <stop offset=".55" stop-color="#152742"/>
+                <stop offset="1" stop-color="#0d1a2e"/>
+              </linearGradient>
+              <linearGradient id="hgGlow" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#40c9ff" stop-opacity=".85"/>
+                <stop offset="1" stop-color="#ffd166" stop-opacity=".7"/>
+              </linearGradient>
+              <linearGradient id="hgScreen" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#1d3557"/>
+                <stop offset="1" stop-color="#10203a"/>
+              </linearGradient>
+            </defs>
+            <rect width="720" height="520" fill="url(#hgSky)"/>
+            <circle cx="600" cy="86" r="46" fill="#ffd166" opacity=".18"/>
+            <circle cx="600" cy="86" r="26" fill="#ffd166" opacity=".55"/>
+            <g opacity=".5">
+              <rect x="30" y="270" width="46" height="180" fill="#182b47"/>
+              <rect x="86" y="220" width="38" height="230" fill="#132440"/>
+              <rect x="134" y="300" width="54" height="150" fill="#1a2d4b"/>
+              <rect x="560" y="240" width="42" height="210" fill="#132440"/>
+              <rect x="612" y="290" width="52" height="160" fill="#182b47"/>
+              <rect x="670" y="250" width="34" height="200" fill="#122240"/>
+            </g>
+            <g opacity=".75">
+              <rect x="46" y="292" width="8" height="8" fill="#40c9ff"/>
+              <rect x="66" y="316" width="8" height="8" fill="#40c9ff"/>
+              <rect x="100" y="250" width="6" height="6" fill="#ffd166"/>
+              <rect x="118" y="278" width="6" height="6" fill="#40c9ff"/>
+              <rect x="578" y="268" width="6" height="6" fill="#ffd166"/>
+              <rect x="630" y="318" width="8" height="8" fill="#40c9ff"/>
+            </g>
+            <rect x="118" y="118" width="484" height="272" rx="20" fill="url(#hgScreen)" stroke="#28405f" stroke-width="2"/>
+            <rect x="140" y="140" width="288" height="162" rx="12" fill="#20395c"/>
+            <path d="M190 300l58-66 44 42 36-30 46 54z" fill="#40c9ff" opacity=".35"/>
+            <circle cx="196" cy="176" r="12" fill="#ffd166" opacity=".8"/>
+            <rect x="446" y="140" width="136" height="16" rx="8" fill="#2e4a70"/>
+            <rect x="446" y="168" width="110" height="10" rx="5" fill="#2a4162"/>
+            <rect x="446" y="190" width="126" height="10" rx="5" fill="#2a4162"/>
+            <rect x="446" y="212" width="88" height="10" rx="5" fill="#2a4162"/>
+            <rect x="446" y="248" width="60" height="24" rx="12" fill="url(#hgGlow)"/>
+            <rect x="140" y="320" width="442" height="12" rx="6" fill="#2a4162"/>
+            <rect x="140" y="320" width="300" height="12" rx="6" fill="#40c9ff"/>
+            <circle cx="440" cy="326" r="9" fill="#ffd166"/>
+            <g transform="translate(452 352)">
+              <rect x="0" y="0" width="64" height="22" rx="11" fill="#40c9ff" opacity=".9"/>
+              <text x="32" y="16" font-size="12" fill="#071120" text-anchor="middle" font-family="sans-serif" font-weight="700">全集</text>
+            </g>
+            <g transform="translate(88 356)">
+              <rect x="0" y="0" width="88" height="60" rx="10" fill="#1b2f4e" stroke="#2b4568"/>
+              <rect x="10" y="12" width="68" height="8" rx="4" fill="#3a5global"/>
+              <rect x="10" y="12" width="68" height="8" rx="4" fill="#3a5680"/>
+              <rect x="10" y="30" width="46" height="6" rx="3" fill="#2a4162"/>
+              <rect x="10" y="44" width="30" height="6" rx="3" fill="#40c9ff" opacity=".8"/>
+            </g>
+            <g transform="translate(196 356)">
+              <rect x="0" y="0" width="88" height="60" rx="10" fill="#1b2f4e" stroke="#2b4568"/>
+              <rect x="10" y="12" width="68" height="8" rx="4" fill="#3a5680"/>
+              <rect x="10" y="30" width="52" height="6" rx="3" fill="#2a4162"/>
+              <rect x="10" y="44" width="36" height="6" rx="3" fill="#ffd166" opacity=".85"/>
+            </g>
+            <g transform="translate(304 356)">
+              <rect x="0" y="0" width="88" height="60" rx="10" fill="#1b2f4e" stroke="#2b4568"/>
+              <rect x="10" y="12" width="68" height="8" rx="4" fill="#3a5680"/>
+              <rect x="10" y="30" width="40" height="6" rx="3" fill="#2a4162"/>
+              <rect x="10" y="44" width="28" height="6" rx="3" fill="#ff6b6b" opacity=".85"/>
+            </g>
+            <g transform="translate(412 356)">
+              <rect x="0" y="0" width="88" height="60" rx="10" fill="#1b2f4e" stroke="#2b4568"/>
+              <rect x="10" y="12" width="68" height="8" rx="4" fill="#3a5680"/>
+              <rect x="10" y="30" width="56" height="6" rx="3" fill="#2a4162"/>
+              <rect x="10" y="44" width="42" height="6" rx="3" fill="#40c9ff" opacity=".8"/>
+            </g>
+          </svg>
+        </div>
+        <span class="player-chip">● 高清播放中</span>
+        <div class="hero-badge"><b>今日更新</b> 4 部剧集 · 12 集全网上线</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点 + 视频 -->
+  <section id="focus" aria-labelledby="focusTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="focusTitle"><i>◆</i>焦点推荐 · 本周必看全集剧集</h2>
+          <p class="sec-desc">编辑部从蓝猫影院官网片库中挑出正在热播与口碑回升的完整剧集，全部支持免费播放电视剧全部内容，按季选集、连贯不跳集。</p>
+        </div>
+        <div class="tag-row" data-filter-group="focus">
+          <span class="tag active" data-filter="all">全部</span>
+          <span class="tag" data-filter="都市">都市情感</span>
+          <span class="tag" data-filter="悬疑">悬疑推理</span>
+          <span class="tag" data-filter="家庭">家庭生活</span>
+        </div>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-card" data-cat="都市">
+          <figure>
+            <svg viewBox="0 0 640 360" role="img" aria-label="都市情感剧《长街灯火》封面：雨夜霓虹街道与并肩而行的两个人影">
+              <defs>
+                <linearGradient id="cf1" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#1a2740"/>
+                  <stop offset="1" stop-color="#0c1526"/>
+                </linearGradient>
+                <linearGradient id="cf1n" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#ff6b6b" stop-opacity=".8"/>
+                  <stop offset="1" stop-color="#40c9ff" stop-opacity=".8"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#cf1)"/>
+              <rect x="0" y="248" width="640" height="112" fill="#0a1220"/>
+              <g fill="#16real"></g>
+              <g fill="#16233a">
+                <rect x="24" y="96" width="74" height="152"/>
+                <rect x="112" y="60" width="58" height="188"/>
+                <rect x="470" y="78" width="64" height="170"/>
+                <rect x="548" y="110" width="70" height="138"/>
+              </g>
+              <g fill="#ffd166" opacity=".85">
+                <rect x="36" y="112" width="10" height="10"/><rect x="60" y="112" width="10" height="10"/>
+                <rect x="36" y="140" width="10" height="10"/><rect x="60" y="168" width="10" height="10"/>
+                <rect x="488" y="96" width="10" height="10"/><rect x="512" y="124" width="10" height="10"/>
+                <rect x="566" y="128" width="10" height="10"/><rect x="590" y="156" width="10" height="10"/>
+              </g>
+              <rect x="176" y="150" width="288" height="26" rx="4" fill="url(#cf1n)" opacity=".65"/>
+              <rect x="176" y="150" width="288" height="26" rx="4" fill="none" stroke="#40c9ff" stroke-opacity=".5"/>
+              <text x="320" y="169" font-size="16" fill="#071120" text-anchor="middle" font-family="sans-serif" font-weight="700">长 街 灯 火</text>
+              <ellipse cx="320" cy="292" rx="120" ry="14" fill="#40c9ff" opacity=".12"/>
+              <g>
+                <circle cx="286" cy="236" r="13" fill="#0e1a2c"/>
+                <path d="M268 292c0-24 8-40 18-40s18 16 18 40z" fill="#0e1a2c"/>
+                <circle cx="352" cy="242" r="12" fill="#0e1a2c"/>
+                <path d="M336 292c0-22 7-36 16-36s16 14 16 36z" fill="#0e1a2c"/>
+              </g>
+              <rect x="0" y="0" width="640" height="360" fill="none" stroke="#2a4162"/>
+            </svg>
+            <span class="play-badge" aria-hidden="true"><span>▶</span></span>
+          </figure>
+          <div class="focus-body">
+            <h3>《长街灯火》全 36 集：一条老街的三代人情与城市更新</h3>
+            <p>以拆迁前的最后一条老街为舞台，串起三代居民的日常摩擦与相互扶持。剧集采用实景拍摄，配乐克制，被观众称为冬日里最踏实的一部家庭情感剧。</p>
+            <div class="meta">
+              <span>导演：陈屿</span><span class="dot"></span><span>主演：宁晚 / 周砚</span><span class="dot"></span><span>播放 862 万</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus-list">
+          <article class="mini-item" data-cat="悬疑">
+            <h3>《雾港第七夜》全 24 集：一桩旧案牵出的港口秘密</h3>
+            <p>悬疑线索层层回收，每集末留钩子但不故弄玄虚，适合一次刷完；蓝猫影院提供全集连贯播放。</p>
+            <div class="mini-foot"><span class="chip">悬疑推理</span><span>创作者 迟野</span><span>播放 512 万</span></div>
+          </article>
+          <article class="mini-item" data-cat="家庭">
+            <h3>《灶台边的春天》全 20 集：一间社区小馆的四季更替</h3>
+            <p>治愈系家常叙事，节气菜谱与家庭关系同步推进，很多观众边看边记菜谱。</p>
+            <div class="mini-foot"><span class="chip">家庭生活</span><span>创作者 阿岚</span><span>播放 388 万</span></div>
+          </article>
+          <article class="mini-item" data-cat="都市">
+            <h3>《你好，凌晨三点》全 16 集：夜班工作者的都市切片</h3>
+            <p>以急诊、便利店、代驾三条夜班线并行，讲城市里被白天忽略的一群人。</p>
+            <div class="mini-foot"><span class="chip">都市情感</span><span>创作者 郑一帧</span><span>播放 276 万</span></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos" aria-labelledby="videosTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="videosTitle"><i>◆</i>剧集片单 · 免费播放电视剧全部</h2>
+          <p class="sec-desc">片单按更新节奏整理，标出集数、类型与创作者。点亮「收藏」可加入个人追剧清单，点赞数据实时回写。</p>
+        </div>
+        <div class="tag-row" data-filter-group="video">
+          <span class="tag active" data-filter="all">全部</span>
+          <span class="tag" data-filter="都市">都市</span>
+          <span class="tag" data-filter="悬疑">悬疑</span>
+          <span class="tag" data-filter="家庭">家庭</span>
+          <span class="tag" data-filter="治愈">治愈</span>
+        </div>
+      </div>
+
+      <div class="video-list">
+        <article class="video-row" data-cat="悬疑">
+          <div class="video-thumb">
+            <svg viewBox="0 0 74 52" role="img" aria-label="悬疑剧《雾港第七夜》缩略图：雾中灯塔轮廓">
+              <rect width="74" height="52" fill="#101f34"/>
+              <rect x="0" y="34" width="74" height="18" fill="#0a1524"/>
+              <path d="M30 34V16l7-6 7 6v18z" fill="#1f3a5c"/>
+              <rect x="33" y="12" width="8" height="5" fill="#ffd166"/>
+              <circle cx="37" cy="9" r="7" fill="#ffd166" opacity=".22"/>
+              <rect x="0" y="26" width="74" height="8" fill="#8fb0d6" opacity=".13"/>
+            </svg>
+          </div>
+          <div class="video-info">
+            <h3>《雾港第七夜》第 1 集：雨夜来客与失踪的船票</h3>
+            <p>悬疑推理 · 创作者 迟野 · 播放 512.4 万</p>
+          </div>
+          <div class="video-actions">
+            <button class="act likeBtn" type="button" data-count="12840">♡ 点赞</button>
+            <button class="act saveBtn" type="button">♡ 收藏</button>
+            <button class="act commentBtn" type="button" data-title="《雾港第七夜》第 1 集">评论</button>
+          </div>
+        </article>
+
+        <article class="video-row" data-cat="都市">
+          <div class="video-thumb">
+            <svg viewBox="0 0 74 52" role="img" aria-label="都市剧《长街灯火》缩略图：霓虹窗格与街灯">
+              <rect width="74" height="52" fill="#16233f"/>
+              <rect x="6" y="10" width="18" height="34" fill="#22375a"/>
+              <rect x="28" y="18" width="14" height="26" fill="#1b2d4b"/>
+              <rect x="46" y="6" width="22" height="38" fill="#22375a"/>
+              <g fill="#ffd166"><rect x="10" y="15" width="4" height="4"/><rect x="18" y="15" width="4" height="4"/><rect x="10" y="24" width="4" height="4"/><rect x="51" y="12" width="5" height="5"/><rect x="60" y="12" width="5" height="5"/><rect x="51" y="22" width="5" height="5"/></g>
+              <rect x="0" y="44" width="74" height="8" fill="#0d1729"/>
+            </svg>
+          </div>
+          <div class="video-info">
+            <h3>《长街灯火》第 12 集：拆迁通知贴上门的那天</h3>
+            <p>都市情感 · 创作者 陈屿工作室 · 播放 862.7 万</p>
+          </div>
+          <div class="video-actions">
+            <button class="act likeBtn" type="button" data-count="21360">♡ 点赞</button>
+            <button class="act saveBtn" type="button">♡ 收藏</button>
+            <button class="act commentBtn" type="button" data-title="《长街灯火》第 12 集">评论</button>
+          </div>
+        </article>
+
+        <article class="video-row" data-cat="家庭">
+          <div class="video-thumb">
+            <svg viewBox="0 0 74 52" role="img" aria-label="家庭剧《灶台边的春天》缩略图：冒着热气的汤锅">
+              <rect width="74" height="52" fill="#241a12"/>
+              <ellipse cx="37" cy="40" rx="24" ry="6" fill="#120c07"/>
+              <path d="M20 24h34v10a10 10 0 0 1-10 10H30a10 10 0 0 1-10-10z" fill="#8a5a2b"/>
+              <rect x="16" y="21" width="42" height="5" rx="2.5" fill="#c98a44"/>
+              <g stroke="#ffd9a0" stroke-width="2" fill="none" opacity=".8">
+                <path d="M30 18c0-4 4-4 4-8"/><path d="M40 18c0-5 5-5 5-9"/>
+              </g>
+            </svg>
+          </div>
+          <div class="video-info">
+            <h3>《灶台边的春天》第 6 集：冬至那锅萝卜牛腩</h3>
+            <p>家庭生活 · 创作者 阿岚 · 播放 388.2 万</p>
+          </div>
+          <div class="video-actions">
+            <button class="act likeBtn" type="button" data-count="9420">♡ 点赞</button>
+            <button class="act saveBtn" type="button">♡ 收藏</button>
+            <button class="act commentBtn" type="button" data-title="《灶台边的春天》第 6 集">评论</button>
+          </div>
+        </article>
+
+        <article class="video-row" data-cat="治愈">
+          <div class="video-thumb">
+            <svg viewBox="0 0 74 52" role="img" aria-label="治愈剧《海边来信》缩略图：海岸线与飞鸟">
+              <rect width="74" height="52" fill="#0f2740"/>
+              <rect x="0" y="30" width="74" height="22" fill="#184a63"/>
+              <rect x="0" y="30" width="74" height="3" fill="#40c9ff" opacity=".6"/>
+              <circle cx="58" cy="14" r="7" fill="#ffd166" opacity=".9"/>
+              <path d="M8 16c4-3 8-3 12 0" stroke="#9fb0d0" stroke-width="1.6" fill="none"/>
+              <path d="M24 22c4-3 8-3 12 0" stroke="#9fb0d0" stroke-width="1.6" fill="none"/>
+              <path d="M0 40c14-5 26 5 40 0s20-6 34-1v13H0z" fill="#103449" opacity=".8"/>
+            </svg>
+          </div>
+          <div class="video-info">
+            <h3>《海边来信》全 12 集：一封寄了二十年的信</h3>
+            <p>治愈影像 · 创作者 苏木 · 播放 205.9 万</p>
+          </div>
+          <div class="video-actions">
+            <button class="act likeBtn" type="button" data-count="6715">♡ 点赞</button>
+            <button class="act saveBtn" type="button">♡ 收藏</button>
+            <button class="act commentBtn" type="button" data-title="《海边来信》全 12 集">评论</button>
+          </div>
+        </article>
+
+        <article class="video-row" data-cat="都市">
+          <div class="video-thumb">
+            <svg viewBox="0 0 74 52" role="img" aria-label="都市剧《你好，凌晨三点》缩略图：深夜便利店灯光">
+              <rect width="74" height="52" fill="#0c1626"/>
+              <rect x="8" y="14" width="42" height="30" fill="#1a2c48"/>
+              <rect x="12" y="18" width="34" height="14" fill="#ffe3a3" opacity=".75"/>
+              <rect x="12" y="36" width="34" height="3" fill="#40c9ff" opacity=".5"/>
+              <rect x="56" y="24" width="10" height="20" fill="#22375a"/>
+              <circle cx="61" cy="20" r="4" fill="#ffd166"/>
+            </svg>
+          </div>
+          <div class="video-info">
+            <h3>《你好，凌晨三点》第 4 集：代驾司机与他的第一单</h3>
+            <p>都市日常 · 创作者 郑一帧 · 播放 276.3 万</p>
+          </div>
+          <div class="video-actions">
+            <button class="act likeBtn" type="button" data-count="8124">♡ 点赞</button>
+            <button class="act saveBtn" type="button">♡ 收藏</button>
+            <button class="act commentBtn" type="button" data-title="《你好，凌晨三点》第 4 集">评论</button>
+          </div>
+        </article>
+
+        <article class="video-row" data-cat="悬疑">
+          <div class="video-thumb">
+            <svg viewBox="0 0 74 52" role="img" aria-label="悬疑剧《第十二封信》缩略图：信封与放大镜">
+              <rect width="74" height="52" fill="#1a1626"/>
+              <rect x="14" y="16" width="34" height="24" rx="3" fill="#e8dcc0"/>
+              <path d="M14 16l17 12 17-12" stroke="#8a6a4a" stroke-width="2" fill="none"/>
+              <circle cx="56" cy="34" r="8" fill="none" stroke="#40c9ff" stroke-width="3"/>
+              <rect x="62" y="40" width="10" height="3" rx="1.5" transform="rotate(40 62 40)" fill="#40c9ff"/>
+            </svg>
+          </div>
+          <div class="video-info">
+            <h3>《第十二封信》全 18 集：每一封信都指向同一个名字</h3>
+            <p>悬疑推理 · 创作者 迟野 · 播放 331.6 万</p>
+          </div>
+          <div class="video-actions">
+            <button class="act likeBtn" type="button" data-count="11480">♡ 点赞</button>
+            <button class="act saveBtn" type="button">♡ 收藏</button>
+            <button class="act commentBtn" type="button" data-title="《第十二封信》全 18 集">评论</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 -->
+  <section id="analysis" aria-labelledby="analysisTitle">
+    <div class="wrap">
+      <div class="analysis">
+        <h2 id="analysisTitle">蓝猫影院观影指南：免费播放电视剧全部到底意味着什么</h2>
+        <p class="lead">很多观众搜索「免费播放电视剧全部」，真正关心的不是口号，而是片库是否完整、剧集是否连贯、播放是否稳定。作为持续运营的视频品牌官网，我们把这件事拆成四个可验证的维度来讲清楚。</p>
+
+        <h3>一、全集完整，是对剧集叙事的尊重</h3>
+        <p>电视剧与短视频最大的差别在于叙事结构：一部 24 集的悬疑剧，前 6 集铺线索、中间 10 集做反转、最后 8 集收束，任何一集缺失都会让观众的推理链断裂。蓝猫影院官网在剧集入库时，会以「季」为单位核对集数与顺序，保证<b>免费播放电视剧全部</b>内容时，观众从第一集点到最后一集不跳号、不丢集。片单页明确标注总集数与当前更新状态，已完结剧目标注「全集」，连载剧目标注「更新至第 N 集」，避免观众点进去才发现缺集。</p>
+        <p>在此基础上，我们对每部剧做了结构化整理：剧名、类型、导演与主创、剧情一句话摘要、适配人群。这样做的好处是，当观众只想找「一集 45 分钟、适合晚饭后连着看」的剧时，可以在类型筛选里快速缩小范围，而不是在海量条目里盲点。全集完整并不等于堆量，能被找到、能被看完，才算真正可用。</p>
+
+        <h3>二、高清与稳定，是免费播放的底线体验</h3>
+        <p>「免费」不应成为画质和流畅度的妥协理由。蓝猫影院官网提供多档清晰度自适应，弱网环境自动降档保流畅，网络恢复后回到高清；播放器支持倍速、选集、记忆播放进度和收藏同步，追剧中途换设备也能接着看。我们同时约束了页面上的商业干扰，尽量让播放页干净——因为对很多观众来说，晚上打开一集剧，需要的是一段不被打断的时间。</p>
+        <p>为了验证效果，平台长期跟踪三个指标：首帧加载时间、卡顿率、播放完成率。<b>专业</b>的技术团队把这三项作为播放体验的红线，一线城市与下沉市场分别采样，遇到区域性波动会优先排查线路。免费播放电视剧全部不是一次性的承诺，而是每天都要重新达成的状态。</p>
+
+        <h3>三、正版与原创，构成内容生态的根</h3>
+        <p>片库的来源决定了平台能走多远。蓝猫影院与多家制作方、发行方建立长期合作，剧集版权清晰可溯；同时依托自有创作者社区，持续孵化原创短剧与单元剧，题材覆盖城市日常、家庭情感、手作生活等。我们相信<b>正版</b>与<b>原创</b>不是对立的两条路，而是同一棵树的根与枝：正版内容提供稳定的主干，原创内容让生态保持生长。</p>
+        <p>在创作者侧，平台提供选题会、脚本打磨、成片诊断三类支持。例如「冬日剧集共创企划」会给出季节题材的创作方向与拍摄建议，创作者报名后进入选题池，入选作品在官网首页获得展示位。我们更看重长期陪伴——一位创作者的第一部剧可能只有 3 集，但第二年可能拿出 12 集的完整作品，这种<b>成长</b>是平台最愿意投入的部分。</p>
+
+        <h3>四、社区与口碑，让观看不止于观看</h3>
+        <p>一部剧好不好看，观众的判断往往比宣传更真实。蓝猫影院的评论区按「剧情」「表演」「节奏」「画面」四个维度组织短评，鼓励具体表达而非情绪刷屏；榜单分为热度榜、新人榜与口碑榜，其中口碑榜权重更偏向完播率与长评质量，尽量避免只靠开播热度冲榜。</p>
+        <p>社区的活力也来自<b>真实</b>互动：观众可以收藏、点赞、复制链接分享给朋友，创作者可以在评论区答疑，专题页会收集观众投票决定下一期企划方向。我们把这些细节写进产品规则，是希望蓝猫影院官网不只是一个播放地址，而是一个能让人留下来讨论剧情、认识同好、发现新剧的地方。用户至上不是标语，是每一次点开播放键时的顺畅，和每一条评论被认真对待的<b>温暖</b>。</p>
+        <p>总结来说，当你在蓝猫影院搜索「免费播放电视剧全部」，我们希望你得到的是四件事：完整的全集、稳定的高清、清晰的正版来源、可以说话也能被听见的社区。这四件事做好了，一个视频品牌才配得上「值得信赖」四个字。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题 -->
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="topicsTitle"><i>◆</i>专题企划 · 官方发布的四组剧集主题</h2>
+          <p class="sec-desc">专题由编辑团队与创作者共同策划，围绕季节、城市与人群组织剧集，持续更新，欢迎投票决定下一期方向。</p>
+        </div>
+        <a class="btn-outline" href="#cta">参与企划报名</a>
+      </div>
+
+      <div class="topic-grid">
+        <article class="topic">
+          <span class="status">更新中 · 已上线 9 部</span>
+          <h3>冬日剧集共创企划：把冬天拍成一集一集</h3>
+          <p>聚焦寒冷季节里的家庭、街区与厨房，收录观众投稿的短剧与官网精选长剧，强调真实生活质感。</p>
+          <ul>
+            <li>《灶台边的春天》冬至特辑</li>
+            <li>《长街灯火》冬日番外短片</li>
+            <li>创作者投稿单元剧《暖气来了》</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status">已完结 · 12 部合集</span>
+          <h3>城市夜行专题：凌晨三点的职业群像</h3>
+          <p>把急诊、代驾、便利店、夜班公交放在同一张地图上，看城市如何在夜里继续运转。</p>
+          <ul>
+            <li>《你好，凌晨三点》全集</li>
+            <li>纪录短剧《夜班公交最后一站》</li>
+            <li>创作者对谈《我们为什么拍夜班》</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status">连载中 · 每周五更新</span>
+          <h3>悬疑线索周：一集一个可推理的钩子</h3>
+          <p>为推理爱好者准备的专题，每部剧配线索清单与人物关系简图，鼓励在评论区公开推理。</p>
+        </article>
+        <article class="topic">
+          <span class="status">长期企划 · 报名开放</span>
+          <h3>新人导演扶持计划：三部剧从 0 到 1</h3>
+          <p>面向首次拍摄剧集的创作者，提供选题辅导、成片诊断与首页展示资源，官方发布入选名单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 作者 -->
+  <section id="authors" aria-labelledby="authorsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="authorsTitle"><i>◆</i>创作者名录 · 支撑内容生态的六位主创</h2>
+          <p class="sec-desc">他们既是剧集作者，也是社区的常驻讨论者。点击「查看档案」可以看到完整作品列表与创作笔记。</p>
+        </div>
+      </div>
+
+      <div class="author-grid">
+        <article class="author">
+          <div class="author-top">
+            <span class="avatar av1">陈</span>
+            <div><div class="author-name">陈屿工作室</div><div class="author-field">都市情感 · 长剧集</div></div>
+          </div>
+          <p>擅长把城市更新中的普通人写进剧本，坚持实景拍摄与生活化台词。代表作《长街灯火》以老街拆迁为切口，讲三代人的让步与坚持，被观众称为「有烟火气的作品」。习惯在开机前走访街区一个月。</p>
+          <div class="author-stats"><span>作品 <b>9</b></span><span>粉丝 <b>42.6万</b></span><span>收藏 <b>18.9万</b></span></div>
+          <button class="author-link" type="button" data-author="陈屿工作室">查看档案 →</button>
+        </article>
+
+        <article class="author">
+          <div class="author-top">
+            <span class="avatar av2">迟</span>
+            <div><div class="author-name">迟野</div><div class="author-field">悬疑推理 · 剧本结构</div></div>
+          </div>
+          <p>前杂志调查记者，转行做剧集后把调查方法带进剧本：先写人物动机，再设计线索。喜欢在评论区公开自己的线索清单，和观众一起对答案。代表作为《雾港第七夜》《第十二封信》。</p>
+          <div class="author-stats"><span>作品 <b>7</b></span><span>粉丝 <b>36.2万</b></span><span>收藏 <b>14.4万</b></span></div>
+          <button class="author-link" type="button" data-author="迟野">查看档案 →</button>
+        </article>
+
+        <article class="author">
+          <div class="author-top">
+            <span class="avatar av3">岚</span>
+            <div><div class="author-name">阿岚</div><div class="author-field">家庭生活 · 美食叙事</div></div>
+          </div>
+          <p>在社区小馆拍摄了三年日常，把节气菜谱和家庭关系编成剧集。她相信一顿饭能讲完一个家庭的性格，镜头里常有没洗的碗和刚买的葱。作品被很多观众当作下饭剧，也常被拿来做菜。</p>
+          <div class="author-stats"><span>作品 <b>11</b></span><span>粉丝 <b>29.8万</b></span><span>收藏 <b>21.3万</b></span></div>
+          <button class="author-link" type="button" data-author="阿岚">查看档案 →</button>
+        </article>
+
+        <article class="author">
+          <div class="author-top">
+            <span class="avatar av4">郑</span>
+            <div><div class="author-name">郑一帧</div><div class="author-field">职场日常 · 纪录剧</div></div>
+          </div>
+          <p>偏爱夜班与凌晨题材，认为一座城市真正的样子藏在下班之后。拍摄时坚持不带剧本先跟拍两周，再决定故事走向。作品节奏慢，但对细节极其较真，片尾常附拍摄手记。</p>
+          <div class="author-stats"><span>作品 <b>6</b></span><span>粉丝 <b>18.5万</b></span><span>收藏 <b>9.7万</b></span></div>
+          <button class="author-link" type="button" data-author="郑一帧">查看档案 →</button>
+        </article>
+
+        <article class="author">
+          <div class="author-top">
+            <span class="avatar av5">苏</span>
+            <div><div class="author-name">苏木</div><div class="author-field">治愈影像 · 散文剧</div></div>
+          </div>
+          <p>来自沿海小城，拍海、拍旧信、拍慢慢消失的码头。作品多为一集 20 分钟的散文剧，画面安静，台词不多。她说自己拍的是「记忆的迟到」，很多观众在评论区写下自己的家乡故事。</p>
+          <div class="author-stats"><span>作品 <b>8</b></span><span>粉丝 <b>24.1万</b></span><span>收藏 <b>12.6万</b></span></div>
+          <button class="author-link" type="button" data-author="苏木">查看档案 →</button>
+        </article>
+
+        <article class="author">
+          <div class="author-top">
+            <span class="avatar av6">白</span>
+            <div><div class="author-name">白露青</div><div class="author-field">文化访谈 · 手作纪录</div></div>
+          </div>
+          <p>以访谈与手作纪录见长，善于让被拍摄者自己讲故事。她的剧集常在一间工作坊里完成，木屑、布头和配音一样重要。近年在做「手艺人的一天」系列，为老手艺留下影像档案。</p>
+          <div class="author-stats"><span>作品 <b>10</b></span><span>粉丝 <b>21.7万</b></span><span>收藏 <b>11.2万</b></span></div>
+          <button class="author-link" type="button" data-author="白露青">查看档案 →</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 榜单与评价 -->
+  <section id="rank" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="rankTitle"><i>◆</i>热度榜与观众口碑 · 真实短评摘要</h2>
+          <p class="sec-desc">榜单数据显示每周更新；短评来自蓝猫影院社区，按维度给出评价，不同长度的评论都保留其位置。</p>
+        </div>
+      </div>
+
+      <div class="dual-grid">
+        <div>
+          <div class="rank-list">
+            <div class="rank"><span class="rank-no">1</span><div><h3>《长街灯火》第 12 集 拆迁通知贴上门的那天</h3><small>都市情感 · 陈屿工作室</small></div><span class="heat">862.7万</span></div>
+            <div class="rank"><span class="rank-no">2</span><div><h3>《雾港第七夜》第 1 集 雨夜来客与失踪的船票</h3><small>悬疑推理 · 迟野</small></div><span class="heat">512.4万</span></div>
+            <div class="rank"><span class="rank-no">3</span><div><h3>《灶台边的春天》第 6 集 冬至那锅萝卜牛腩</h3><small>家庭生活 · 阿岚</small></div><span class="heat">388.2万</span></div>
+            <div class="rank"><span class="rank-no">4</span><div><h3>《第十二封信》全 18 集</h3><small>悬疑推理 · 迟野</small></div><span class="heat">331.6万</span></div>
+            <div class="rank"><span class="rank-no">5</span><div><h3>《你好，凌晨三点》第 4 集 代驾司机与他的第一单</h3><small>职场日常 · 郑一帧</small></div><span class="heat">276.3万</span></div>
+            <div class="rank"><span class="rank-no">6</span><div><h3>《海边来信》全 12 集</h3><small>治愈影像 · 苏木</small></div><span class="heat">205.9万</span></div>
+            <div class="rank"><span class="rank-no">7</span><div><h3>《手艺人的一天》第 3 集 一张竹椅要坐十年</h3><small>文化访谈 · 白露青</small></div><span class="heat">187.4万</span></div>
+          </div>
+        </div>
+
+        <div class="comment-col">
+          <article class="review">
+            <div class="review-top"><b>林间有风</b><span>剧情</span><span class="stars">★★★★★</span></div>
+            <p>《长街灯火》最打动我的是它没有把拆迁写成对立，而是写每个人的为难。第 12 集那顿饭拍了整整七分钟，我一句话都没快进。全集能一次看完，很过瘾。</p>
+          </article>
+          <article class="review short">
+            <div class="review-top"><b>夜航船</b><span>节奏</span><span class="stars">★★★★☆</span></div>
+            <p>悬疑线收得干净，没有硬凑第四集反转。就是字幕有点小。</p>
+          </article>
+          <article class="review">
+            <div class="review-top"><b>阿岚的观众</b><span>画面</span><span class="stars">★★★★★</span></div>
+            <p>看《灶台边的春天》会饿。镜头里的锅气是真的，不是摆拍。冬至那集我照着做了萝卜牛腩，家里人说味道和剧里一样踏实。</p>
+          </article>
+          <article class="review short">
+            <div class="review-top"><b>半页笔记</b><span>表演</span><span class="stars">★★★★☆</span></div>
+            <p>配角的表演比主角更有生活味，希望多给老街邻居们一些戏份。</p>
+          </article>
+          <article class="review">
+            <div class="review-top"><b>海边来信收件人</b><span>剧情</span><span class="stars">★★★★★</span></div>
+            <p>我是在外地打工的时候看完《海边来信》的，第十二集那封信读出来的时候我直接哭了。谢谢创作者把这么安静的故事拍出来，让我想起家里的旧码头。</p>
+          </article>
+          <article class="review short">
+            <div class="review-top"><b>三点钟便利店</b><span>节奏</span><span class="stars">★★★☆☆</span></div>
+            <p>选题很好，第三集之后有点散了，但还会继续追，希望官网更新稳定些。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 动态 / FAQ / 合作 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="three-grid">
+        <div>
+          <div class="sec-head" style="margin-bottom:18px">
+            <h2 id="newsTitle" style="font-size:22px"><i>◆</i>企业动态 · 官方发布</h2>
+          </div>
+          <div class="news-list">
+            <div class="news">
+              <time datetime="2026-12-01">12-01</time>
+              <div><h3>12 月剧集片单上线，新增 42 部全集剧</h3><p>覆盖都市、悬疑、家庭与治愈四类，全部支持免费播放电视剧全部内容。</p></div>
+            </div>
+            <div class="news">
+              <time datetime="2026-11-26">11-26</time>
+              <div><h3>「冬日剧集共创企划」报名通道开启</h3><p>面向所有注册创作者，入选作品将在官网专题获得展示位与成片诊断支持。</p></div>
+            </div>
+            <div class="news">
+              <time datetime="2026-11-18">11-18</time>
+              <div><h3>播放器升级：记忆进度与多端同步</h3><p>继续观看列表已支持跨设备同步，高清档位自适应优化完成。</p></div>
+            </div>
+            <div class="news">
+              <time datetime="2026-11-05">11-05</time>
+              <div><h3>口碑榜规则调整，增加完播率权重</h3><p>官方发布新榜单说明，降低开播热度对排名的短期影响。</p></div>
+            </div>
+          </div>
+
+          <h3 style="font-size:16px;font-weight:750;margin:26px 0 12px;color:var(--ink)">合作品牌与伙伴</h3>
+          <div class="partner-wall">
+            <span class="partner">星河制作</span>
+            <span class="partner">南岸影业</span>
+            <span class="partner">旧城工作室</span>
+            <span class="partner">海风发行</span>
+            <span class="partner">青竹文化</span>
+          </div>
+        </div>
+
+        <div id="faq">
+          <div class="sec-head" style="margin-bottom:18px">
+            <h2 style="font-size:22px"><i>◆</i>帮助中心 · 常见问题</h2>
+          </div>
+
+          <details class="faq" open>
+            <summary>「免费播放电视剧全部」是每一集都能看吗？</summary>
+            <p>是的。蓝猫影院官网标注「全集」的剧目，已完结部分按顺序完整上线，连载剧目标注更新进度，观众可按集连贯播放，不跳号不丢集。</p>
+          </details>
+          <details class="faq">
+            <summary>观看是否需要注册账号？</summary>
+            <p>基础观看无需注册。注册后可使用收藏、点赞、记忆进度和多端同步；创作者账号还可提交作品参与专题企划。</p>
+          </details>
+          <details class="faq">
+            <summary>清晰度可以自己选择吗？</summary>
+            <p>播放器提供自适应与手动两档控制，弱网环境会自动降档保流畅，网络恢复后回到更高清档位。</p>
+          </details>
+          <details class="faq">
+            <summary>怎么参与冬日剧集共创企划？</summary>
+            <p>点击页面上方或底部的「投稿」按钮填写作品信息与成片链接，编辑团队会在五个工作日内反馈选题建议或成片诊断意见。</p>
+          </details>
+          <details class="faq">
+            <summary>口碑榜和热度榜有什么区别？</summary>
+            <p>热度榜侧重播放与互动量，口碑榜提高完播率与长评质量权重，更适合想找耐看剧集的观众参考。</p>
+          </details>
+          <details class="faq">
+            <summary>发现内容有误或播放异常怎么办？</summary>
+            <p>可在播放页使用「反馈」入口提交剧名、集数与问题截图，技术团队会按优先级处理并回访结果。</p>
+          </details>
+        </div>
+      </div>
+
+      <div class="cta" id="cta">
+        <div>
+          <h2>把你的剧集放上官网首页</h2>
+          <p>蓝猫影院官网持续运营原创内容生态，欢迎制作团队与个人创作者投稿。通过审核的作品将进入官方专题展示，并获得成片诊断、选题建议与社区推广支持。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn-primary" type="button" id="ctaSubmit">立即投稿</button>
+          <button class="btn-outline" type="button" id="ctaShare">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6 6l7 6-7 6V6z" fill="#40c9ff"/><circle cx="17" cy="8" r="2.4" fill="#ffd166"/><circle cx="18.5" cy="15.5" r="2" fill="#ff6b6b"/></svg>
+          </span>
+          <span><span class="brand-name">蓝猫<em>影院</em></span><span class="brand-sub">LANMAO CINEMA</span></span>
+        </div>
+        <p>蓝猫影院官方网站 | 版权所有 | 持续运营中。平台专注免费播放电视剧全部与高清正版影视内容，聚合原创剧集、创作者社区与精品专题，为用户提供专业、值得信赖的在线观影体验。</p>
+      </div>
+
+      <div class="foot-col">
+        <h4>内容导航</h4>
+        <a href="#focus">焦点推荐</a>
+        <a href="#videos">剧集片单</a>
+        <a href="#topics">专题企划</a>
+        <a href="#rank">榜单口碑</a>
+      </div>
+      <div class="foot-col">
+        <h4>创作者</h4>
+        <a href="#authors">创作者名录</a>
+        <a href="#cta">投稿入口</a>
+        <a href="#topics">共创企划</a>
+        <a href="#faq">帮助中心</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于品牌</h4>
+        <a href="#analysis">观影指南</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">常见问题</a>
+        <span>合作联系：brand@lanmao-cinema.example</span>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© 2026 蓝猫影院 官方网站 · 企业级视频内容平台 · 持续运营中</span>
+      <span>内容备案号：影剧备字·示例号 ｜ 品牌与内容版权归原权利人所有</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" id="modalBox">
+    <h3 id="modalTitle">投稿</h3>
+    <p class="sub" id="modalSub">填写作品信息，编辑团队将在五个工作日内回复。</p>
+    <div id="modalFields">
+      <label for="fName">作品名称</label>
+      <input id="fName" type="text" placeholder="例如：长街灯火（番外）">
+      <label for="fType">作品类型</label>
+      <select id="fType">
+        <option>都市情感</option>
+        <option>悬疑推理</option>
+        <option>家庭生活</option>
+        <option>治愈影像</option>
+        <option>文化访谈</option>
+      </select>
+      <label for="fNote">作品简介</label>
+      <textarea id="fNote" placeholder="一句话讲清楚故事，以及你希望观众看到什么。"></textarea>
+    </div>
+    <div class="modal-foot">
+      <button class="m-cancel" type="button" id="modalCancel">取消</button>
+      <button class="m-ok" type="button" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 搜索反馈 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchHint = document.getElementById('searchHint');
+  var searchBtn = document.getElementById('searchBtn');
+  var keywordMap = [
+    {k:'长街灯火', t:'《长街灯火》全 36 集 · 都市情感'},
+    {k:'雾港第七夜', t:'《雾港第七夜》全 24 集 · 悬疑推理'},
+    {k:'灶台', t:'《灶台边的春天》全 20 集 · 家庭生活'},
+    {k:'凌晨三点', t:'《你好，凌晨三点》全 16 集 · 职场日常'},
+    {k:'海边来信', t:'《海边来信》全 12 集 · 治愈影像'},
+    {k:'第十二封信', t:'《第十二封信》全 18 集 · 悬疑推理'},
+    {k:'全集', t:'片单支持按全集连播，共 42 部剧集入口'},
+    {k:'免费', t:'当前片库全部支持免费播放电视剧全部内容'}
+  ];
+  function runSearch(){
+    var val = searchInput.value.trim();
+    if(!val){
+      searchHint.innerHTML = '试试搜索 <b>长街灯火</b>、<b>雾港第七夜</b> 或 <b>全集</b>';
+      searchHint.classList.add('open');
+      return;
+    }
+    var hit = keywordMap.filter(function(item){
+      return item.k.indexOf(val) > -1 || val.indexOf(item.k) > -1;
+    });
+    if(hit.length){
+      searchHint.innerHTML = '为你找到 ' + hit.length + ' 条相关结果：<br>' + hit.slice(0,3).map(function(h){
+        return '· <b>' + h.t + '</b>';
+      }).join('<br>');
+      showToast('已匹配 ' + hit.length + ' 部相关剧集');
+    } else {
+      searchHint.innerHTML = '暂未匹配「<b>' + val.replace(/[<>&]/g,'') + '</b>」，可尝试搜索「全集」「悬疑」或创作者昵称。';
+      showToast('没有找到相关剧集，换个关键词试试');
+    }
+    searchHint.classList.add('open');
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ runSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(!searchInput.value.trim()){ searchHint.classList.remove('open'); }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')){ searchHint.classList.remove('open'); }
+  });
+
+  /* 点赞/收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.likeBtn');
+    if(like){
+      var base = parseInt(like.getAttribute('data-count') || '0', 10);
+      var liked = like.classList.toggle('liked');
+      var count = liked ? base + 1 : base;
+      like.textContent = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + (count >= 10000 ? (count/10000).toFixed(1) + '万' : count);
+      showToast(liked ? '已点赞，感谢支持创作者' : '已取消点赞');
+      return;
+    }
+    var save = e.target.closest('.saveBtn');
+    if(save){
+      var saved = save.classList.toggle('saved');
+      save.textContent = saved ? '♥ 已收藏' : '♡ 收藏';
+      showToast(saved ? '已加入追剧清单' : '已从追剧清单移除');
+      return;
+    }
+  });
+
+  /* 标签筛选 */
+  function bindFilter(groupName){
+    var group = document.querySelector('[data-filter-group="' + groupName + '"]');
+    if(!group) return;
+    var container = groupName === 'focus'
+      ? document.querySelector('.focus-grid')
+      : document.querySelector('.video-list');
+    group.addEventListener('click', function(e){
+      var tag = e.target.closest('.tag');
+      if(!tag) return;
+      group.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('active'); });
+      tag.classList.add('active');
+      var key = tag.getAttribute('data-filter');
+      var items = groupName === 'focus'
+        ? container.querySelectorAll('[data-cat]')
+        : container.querySelectorAll('.video-row');
+      var shown = 0;
+      items.forEach(function(item){
+        var ok = key === 'all' || item.getAttribute('data-cat') === key;
+        item.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      showToast('筛选结果：' + shown + ' 部剧集');
+    });
+  }
+  bindFilter('focus');
+  bindFilter('video');
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalSub = document.getElementById('modalSub');
+  var modalFields = document.getElementById('modalFields');
+  var modalOk = document.getElementById('modalOk');
+
+  function openModal(opts){
+    modalTitle.textContent = opts.title;
+    modalSub.textContent = opts.sub;
+    if(opts.fields){
+      modalFields.style.display = '';
+    } else {
+      modalFields.style.display = 'none';
+    }
+    modalOk.textContent = opts.okText || '提交';
+    modalOk.dataset.mode = opts.mode || 'submit';
+    modalOk.dataset.payload = opts.payload || '';
+    modalMask.classList.add('open');
+    setTimeout(function(){
+      var firstInput = modalFields.querySelector('input, textarea');
+      if(opts.fields && firstInput){ firstInput.focus(); }
+    }, 60);
+  }
+  function closeModal(){ modalMask.classList.remove('open'); }
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal({title:'投稿作品', sub:'填写作品信息，编辑团队将在五个工作日内回复。', fields:true, mode:'submit', okText:'提交作品'});
+  });
+  document.getElementById('ctaSubmit').addEventListener('click', function(){
+    openModal({title:'投稿作品', sub:'蓝猫影院官网欢迎原创剧集投稿，提交后将进入选题池。', fields:true, mode:'submit', okText:'提交作品'});
+  });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ closeModal(); }
+  });
+  modalOk.addEventListener('click', function(){
+    var mode = modalOk.dataset.mode;
+    if(mode === 'comment'){
+      var v = document.getElementById('commentText');
+      if(v && !v.value.trim()){
+        showToast('请先写一句短评');
+        return;
+      }
+      closeModal();
+      showToast('短评已提交，审核后展示');
+      return;
+    }
+    var name = document.getElementById('fName');
+    if(mode === 'submit' && name && !name.value.trim()){
+      showToast('请填写作品名称');
+      return;
+    }
+    closeModal();
+    showToast(mode === 'submit' ? '投稿已提交，请留意站内通知' : '提交成功');
+  });
+
+  document.addEventListener('click', function(e){
+    var c = e.target.closest('.commentBtn');
+    if(c){
+      openModal({
+        title:'评论：' + (c.getAttribute('data-title') || '剧集'),
+        sub:'写下你的具体感受，可包含剧情、表演、节奏或画面维度。',
+        fields:false,
+        mode:'comment',
+        okText:'发布短评'
+      });
+      var box = document.getElementById('modalBox');
+      if(!box.querySelector('#commentText')){
+        var ta = document.createElement('textarea');
+        ta.id = 'commentText';
+        ta.placeholder = '例如：第 12 集那顿饭拍了七分钟，我一句话都没快进。';
+        ta.style.width = '100%';
+        ta.style.marginTop = '14px';
+        ta.style.minHeight = '96px';
+        box.insertBefore(ta, box.querySelector('.modal-foot'));
+      }
+      return;
+    }
+    var a = e.target.closest('.author-link');
+    if(a){
+      var name = a.getAttribute('data-author');
+      openModal({
+        title:name + ' · 创作者档案',
+        sub:'擅长领域与作品列表节选。蓝猫影院官网创作者页提供完整档案、创作笔记与近期更新。',
+        fields:false,
+        mode:'info',
+        okText:'关注创作者'
+      });
+      return;
+    }
+  });
+
+  /* 分享与复制 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); }, function(){ showToast('复制失败，请手动选择地址'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast(okMsg); }catch(err){ showToast('复制失败，请手动选择地址'); }
+      document.body.removeChild(ta);
+    }
+  }
+  function shareSheet(){
+    openModal({
+      title:'分享蓝猫影院',
+      sub:'把这份剧集片单发给朋友：微信 / 微博 / QQ 等平台均可粘贴。',
+      fields:false,
+      mode:'share',
+      okText:'复制链接'
+    });
+    modalOk.dataset.mode = 'share';
+  }
+  document.getElementById('shareBtn').addEventListener('click', shareSheet);
+  document.getElementById('ctaShare').addEventListener('click', function(){
+    copyText('蓝猫影院官网 · 免费播放电视剧全部：https://lanmao-cinema.example/list', '链接已复制，去分享给朋友吧');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 模态框分享复制 */
+  modalOk.addEventListener('click', function(){
+    if(modalOk.dataset.mode === 'share'){
+      copyText('蓝猫影院官网 · 免费播放电视剧全部：https://lanmao-cinema.example/list', '链接已复制，去分享给朋友吧');
+    }
+  });
+
+  /* ESC 关闭 */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeModal(); searchHint.classList.remove('open'); }
+  });
+
+  /* 数字滚动（首屏统计） */
+  var stats = document.querySelectorAll('.stat b');
+  var played = false;
+  function animateStats(){
+    if(played) return;
+    played = true;
+    stats.forEach(function(el){
+      var text = el.textContent;
+      var m = text.match(/[\d\.]+/);
+      if(!m) return;
+      var target = parseFloat(m[0]);
+      var suffix = text.replace(m[0], '');
+      var decimals = (m[0].split('.')[1] || '').length;
+      var start = null;
+      var dur = 1100;
+      function step(ts){
+        if(!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        var val = target * eased;
+        el.textContent = (decimals ? val.toFixed(decimals) : Math.round(val)) + suffix;
+        if(p < 1){ requestAnimationFrame(step); }
+        else { el.textContent = text; }
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  var hero = document.querySelector('.hero');
+  if('IntersectionObserver' in window && hero){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ animateStats(); io.disconnect(); }
+      });
+    }, {threshold:.3});
+    io.observe(hero);
+  } else {
+    animateStats();
+  }
+
+})();
+</script>
+</body>
+  </html>
